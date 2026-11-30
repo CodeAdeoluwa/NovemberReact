@@ -3,6 +3,7 @@ import Navbar from "./components/Navbar"
 import Footer from "./components/Footer"
 import ProfileCard from "./components/ProfileCard"
 import Tag from "./components/Tag"
+import Counter from "./components/Counter"
 
 function App(){
 
@@ -24,7 +25,9 @@ function App(){
         <Tag>   <ProfileCard name="Daniel" role= "Lawyer"/> </Tag>
         <Tag>   <ProfileCard name="Bisi" role="Doctor"/> </Tag>
 
-        
+        <Counter/>
+        <Counter/>
+
       <Footer/>
     </div>
   )
