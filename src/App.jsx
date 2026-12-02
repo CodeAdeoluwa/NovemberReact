@@ -4,7 +4,7 @@ import Footer from "./components/Footer"
 import ProfileCard from "./components/ProfileCard"
 import Tag from "./components/Tag"
 import Counter from "./components/Counter"
-
+import Timer from "./components/Timer"
 function App(){
 
   const name = "Adeoluwa"
@@ -27,7 +27,7 @@ function App(){
 
         <Counter/>
         <Counter/>
-
+        <Timer/>
       <Footer/>
     </div>
   )
