@@ -2,6 +2,8 @@ import { useState, useEffect } from "react";
 function Timer(){
     const [time, setTime] = useState(0)
 
+    console.log(new Date());
+    
     useEffect(() => {
         // if(time === 0) return;
 

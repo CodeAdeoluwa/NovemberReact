@@ -5,6 +5,8 @@ import ProfileCard from "./components/ProfileCard"
 import Tag from "./components/Tag"
 import Counter from "./components/Counter"
 import Timer from "./components/Timer"
+
+import Clock from "./components/Clock"
 function App(){
 
   const name = "Adeoluwa"
@@ -28,6 +30,8 @@ function App(){
         <Counter/>
         <Counter/>
         <Timer/>
+
+        <Clock/>
       <Footer/>
     </div>
   )
