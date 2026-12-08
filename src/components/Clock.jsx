@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-
+import { Link } from "react-router-dom";
 function Clock(){
     const [time, setTime] = useState(new Date());
     const [use24hr, setUse24hr] = useState(false);
@@ -28,6 +28,8 @@ function Clock(){
             <p>{time.toDateString()}</p>
 
             <button onClick={() => setUse24hr(prev => !prev)}>Switch to {use24hr ? "12 hours" : "24 hours"}</button>
+<br />
+            <Link to='/counter'>Counter</Link>
         </div>
     )
 

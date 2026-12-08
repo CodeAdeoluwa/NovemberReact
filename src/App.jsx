@@ -7,6 +7,11 @@ import Counter from "./components/Counter"
 import Timer from "./components/Timer"
 
 import Clock from "./components/Clock"
+
+import { Routes, Route } from "react-router-dom"
+import Unique from "./components/Unique"
+import Details from "./components/Details"
+
 function App(){
 
   const name = "Adeoluwa"
@@ -14,24 +19,31 @@ function App(){
   return(
     <div>
       <Navbar/>
-      <h1 className="welcome">Hello World</h1>
+      {/* <h1 className="welcome">Hello World</h1>
       <p>My name is {name} </p>
-      <p>I'm a {job}</p>
+      <p>I'm a {job}</p> */}
 
       {/* <ProfileCard name="Adeoluwa" role="Software Engineer"/>
       <ProfileCard name="Solaniyun" role="Lawyer"/> */}
 
       
 
-        <Tag>   <ProfileCard name="Adeoluwa" role="software engineer"/> </Tag>
+        {/* <Tag>   <ProfileCard name="Adeoluwa" role="software engineer"/> </Tag>
         <Tag>   <ProfileCard name="Daniel" role= "Lawyer"/> </Tag>
         <Tag>   <ProfileCard name="Bisi" role="Doctor"/> </Tag>
 
         <Counter/>
         <Counter/>
-        <Timer/>
+        <Timer/> */}
 
-        <Clock/>
+        {/* <Clock/> */}
+
+        <Routes>
+        <Route path="/clock" element={<Clock/>}></Route>
+        <Route path="/counter" element={<Counter/>}></Route>
+        <Route path="/unique" element={<Unique/>}></Route>
+        <Route path="/unique/:id" element={<Details/>}></Route>
+        </Routes>
       <Footer/>
     </div>
   )
