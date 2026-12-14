@@ -5,12 +5,13 @@ import ProfileCard from "./components/ProfileCard"
 import Tag from "./components/Tag"
 import Counter from "./components/Counter"
 import Timer from "./components/Timer"
-
+import { HiOutlineHome } from "react-icons/hi2";
 import Clock from "./components/Clock"
 
 import { Routes, Route } from "react-router-dom"
 import Unique from "./components/Unique"
 import Details from "./components/Details"
+import Api from "./components/Api"
 
 function App(){
 
@@ -19,6 +20,9 @@ function App(){
   return(
     <div>
       <Navbar/>
+
+      <HiOutlineHome/>
+      <Api/>
       {/* <h1 className="welcome">Hello World</h1>
       <p>My name is {name} </p>
       <p>I'm a {job}</p> */}
