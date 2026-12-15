@@ -12,6 +12,7 @@ import { Routes, Route } from "react-router-dom"
 import Unique from "./components/Unique"
 import Details from "./components/Details"
 import Api from "./components/Api"
+import Hook from "./components/Hook"
 
 function App(){
 
@@ -20,7 +21,7 @@ function App(){
   return(
     <div>
       <Navbar/>
-
+<Hook/>
       <HiOutlineHome/>
       <Api/>
       {/* <h1 className="welcome">Hello World</h1>
